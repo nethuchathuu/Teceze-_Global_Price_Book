@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Professional Business Design System - Teceze Global Price Book */
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 210 24% 16%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 24% 16%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 24% 16%;
+
+    --primary: 215 84% 35%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 215 84% 45%;
+    
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 215 25% 27%;
+
+    --muted: 215 27% 97%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 210 100% 97%;
+    --accent-foreground: 215 84% 35%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 215 27% 92%;
+    --input: 215 27% 92%;
+    --ring: 215 84% 35%;
+    
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 98%;
+    
+    --warning: 48 96% 53%;
+    --warning-foreground: 26 83% 14%;
+    
+    /* Professional gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(215 84% 35%), hsl(215 84% 45%));
+    --gradient-secondary: linear-gradient(135deg, hsl(210 40% 96%), hsl(215 27% 97%));
+    --gradient-hero: linear-gradient(135deg, hsl(215 84% 35%), hsl(220 84% 42%), hsl(225 84% 49%));
+    
+    /* Professional shadows */
+    --shadow-card: 0 2px 10px -3px hsl(215 84% 35% / 0.1), 0 10px 20px -15px hsl(215 84% 35% / 0.2);
+    --shadow-elevated: 0 4px 20px -4px hsl(215 84% 35% / 0.15), 0 20px 40px -20px hsl(215 84% 35% / 0.2);
+    --shadow-pricing: 0 8px 30px -8px hsl(215 84% 35% / 0.2), 0 20px 60px -20px hsl(215 84% 35% / 0.15);
+    
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 210 24% 10%;
+    --foreground: 210 40% 98%;
+
+    --card: 210 24% 12%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 210 24% 12%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 215 84% 55%;
+    --primary-foreground: 210 24% 10%;
+    --primary-glow: 215 84% 65%;
+
+    --secondary: 210 24% 16%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 210 24% 16%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 210 24% 16%;
+    --accent-foreground: 215 84% 55%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 210 24% 20%;
+    --input: 210 24% 20%;
+    --ring: 215 84% 55%;
+    
+    --success: 142 76% 46%;
+    --success-foreground: 210 24% 10%;
+    
+    --warning: 48 96% 63%;
+    --warning-foreground: 26 83% 14%;
+    
+    /* Dark mode gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(215 84% 55%), hsl(215 84% 65%));
+    --gradient-secondary: linear-gradient(135deg, hsl(210 24% 16%), hsl(210 24% 20%));
+    --gradient-hero: linear-gradient(135deg, hsl(215 84% 35%), hsl(220 84% 45%), hsl(225 84% 55%));
+    
+    /* Dark mode shadows */
+    --shadow-card: 0 2px 10px -3px hsl(0 0% 0% / 0.3), 0 10px 20px -15px hsl(0 0% 0% / 0.4);
+    --shadow-elevated: 0 4px 20px -4px hsl(0 0% 0% / 0.4), 0 20px 40px -20px hsl(0 0% 0% / 0.5);
+    --shadow-pricing: 0 8px 30px -8px hsl(0 0% 0% / 0.5), 0 20px 60px -20px hsl(0 0% 0% / 0.4);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

@@ -20,7 +20,7 @@ const PriceBookHeader = () => {
           </div>
           
           <h1 className="text-5xl font-bold mb-4 tracking-tight">
-            Teceze Global Price Book
+            Global Price Book
           </h1>
           
           <p className="text-xl text-primary-foreground/90 mb-8 max-w-2xl mx-auto">

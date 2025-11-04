@@ -24,11 +24,11 @@ const PricingResult = ({ result, onNewCalculation }: PricingResultProps) => {
   };
 
   const handleShare = () => {
-    const shareText = `Teceze Global Pricing: ${formatCurrency(result.basePrice, result.currency)} for ${result.serviceType} (${result.serviceLevel}) in ${result.configuration.country}`;
+    const shareText = `GlobalTech Pricing: ${formatCurrency(result.basePrice, result.currency)} for ${result.serviceType} (${result.serviceLevel}) in ${result.configuration.country}`;
     
     if (navigator.share) {
       navigator.share({
-        title: 'Teceze Global Pricing Quote',
+        title: 'GlobalTech Pricing Quote',
         text: shareText,
         url: window.location.href,
       });
@@ -45,7 +45,7 @@ const PricingResult = ({ result, onNewCalculation }: PricingResultProps) => {
       // Company Header
       doc.setFontSize(20);
       doc.setTextColor(0, 51, 102); // Dark blue
-      doc.text('TECEZE GLOBAL', 20, 30);
+      doc.text('GlobalTech', 20, 30);
       
       doc.setFontSize(12);
       doc.setTextColor(0, 0, 0);
@@ -203,13 +203,13 @@ const PricingResult = ({ result, onNewCalculation }: PricingResultProps) => {
         doc.setPage(i);
         doc.setFontSize(8);
         doc.setTextColor(128, 128, 128);
-        doc.text('Teceze Global - Professional IT Services', 20, 290);
+        doc.text('GlobalTech - Professional IT Services', 20, 290);
         doc.text(`Page ${i} of ${pageCount}`, 180, 290);
         doc.text(`Generated on ${new Date().toLocaleDateString()}`, 150, 285);
       }
       
       // Save the PDF
-      const filename = `Teceze-Quote-${result.configuration.country}-${Date.now()}.pdf`;
+      const filename = `GlobalTech-Quote-${result.configuration.country}-${Date.now()}.pdf`;
       doc.save(filename);
       
       toast.success("PDF quote downloaded successfully!");
